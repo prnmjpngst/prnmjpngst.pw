@@ -44,7 +44,7 @@ if (process.env.NODE_ENV === "development") {
 
 // https://astro.build/config
 export default defineConfig({
-	site: prnmjpngst.pw,
+	site: https://prnmjpngst.github.io,
 	
 	base: "/",
 	trailingSlash: "always",
